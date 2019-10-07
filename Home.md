@@ -9,3 +9,7 @@
 - 画像の投稿機能付き 
 - ユーザ毎にポイントを保持していて、発言をする度に1ポイント増える 
 - ポイントを消費してコメントに「いいね」することができる
+
+- フロントエンドは一番慣れているVue.jsで
+- DynamoDBをちゃんと理解するため、AppSyncのdatasourceをLambdaにして、LambdaからDynamoDBを操作する
+- LambdaはPython3.7で
