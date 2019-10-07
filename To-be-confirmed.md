@@ -7,3 +7,8 @@
   - Lambdaの冪等性対策どうする（非同期処理は複数回呼ばれる可能性ありのため）
     - コメントに対して、ポイント付与完了フラグを立てる
     - ポイント履歴をつくる
+
+- 今回実装しないだろうけど、気になるトピック
+  - batchget / batchwrite
+  - global table
+  - point in time recovery
