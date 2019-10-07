@@ -12,4 +12,4 @@
 
 - フロントエンドは一番慣れているVue.jsで
 - DynamoDBをちゃんと理解するため、AppSyncのdatasourceをLambdaにして、LambdaからDynamoDBを操作する
-- LambdaはPython3.7で
+- LambdaはPython3.7で書く
